@@ -1,0 +1,6 @@
+{
+  "name": "Hiệu Suất Phản Ứng Trong Đời Sống",
+  "description": "Web App giáo dục STEM Hóa học THPT: khám phá hiệu suất phản ứng, luyện tập 10 dạng bài, phòng thí nghiệm ảo, trò chơi tương tác và kiểm tra đánh giá.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
